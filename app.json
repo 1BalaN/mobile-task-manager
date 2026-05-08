@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Task Manager",
+    "slug": "mobile-todo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.mobiletodo"
+    },
+    "android": {
+      "package": "com.example.mobiletodo"
+    }
+  }
+}
